@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background color (optional) -->
+    <item android:id="@+id/background">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF0000" /> <!-- Optional: red background -->
+        </shape>
+    </item>
+    <!-- Image overlay -->
+    <item android:id="@+id/image">
+        <bitmap
+            android:src="@drawable/new_bg"
+            android:gravity="fill" />
+    </item>
+</layer-list>
